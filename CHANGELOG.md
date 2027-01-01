@@ -2,6 +2,7 @@
 
 Format: `YYYY-MM-DD [origin] summary`. Origin is `hub`, `section` or `import`.
 
+- 2026-12-31 [hub] `claude/project-instructions.md`: shared lab changes go through `ops` (the project writes an OPS REQUEST). Added to the Claude Project the same day.
 - 2026-12-29 [hub] Public copy generalized further: access point model, building and switch names, SSID names, internal hostnames, hypervisor name and address range replaced with generic names (Meraki access point, Building 1/2, switch 1/2, IoT SSID, `{{LAB_DOMAIN}}`). Docs only.
 - 2026-12-28 [hub] `claude/project-instructions.md`: new session-start rule, read the latest `main` first (sync the GitHub source before relying on any file). Paste into the Claude Project's instructions.
 - 2026-12-28 [hub] `README.md` status re-checked against the changelog and the hub's lab-facts: nothing changed since 2026-12-11 (`pi-arduino` not built, still waiting on its fixed IP and MQTT client certificates); date bumped. Docs only.
